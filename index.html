@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shapira Bismi M | Aspiring Data Analyst</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+<style>
+:root{
+  --bg:#f6f6f7; --surface:#ffffff; --ink:#23262b; --muted:#666b73; --line:#dcdde0; --accent:#3d434b; --soft:#ececee;
+  --bar:#b9bcc2;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#1c1e22;--surface:#25282d;--ink:#eceef0;--muted:#a3a8b0;--line:#3a3e45;--accent:#d5d8dd;--soft:#2d3137;--bar:#565b63;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#1c1e22;--surface:#25282d;--ink:#eceef0;--muted:#a3a8b0;--line:#3a3e45;--accent:#d5d8dd;--soft:#2d3137;--bar:#565b63;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Manrope",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);border-bottom:1px solid var(--line)}
+nav{max-width:1040px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;gap:16px}
+.brand{font:600 20px "Newsreader",Georgia,serif;text-decoration:none}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:6px 12px;border-radius:6px;text-decoration:none;font-size:14px;font-weight:500;color:var(--muted);white-space:nowrap}
+nav ul a:hover{background:var(--soft);color:var(--ink)}
+main{max-width:1040px;margin:auto;padding:0 24px}
+section{padding:72px 0 8px}
+h2{font:600 32px/1.2 "Newsreader",Georgia,serif;margin:0 0 28px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center;padding:72px 0 24px}
+.hero h1{font:600 clamp(40px,6vw,64px)/1.05 "Newsreader",Georgia,serif;margin:0 0 12px;letter-spacing:-.01em}
+.role{font-size:20px;font-weight:600;color:var(--accent);margin:0 0 16px}
+.hero p{color:var(--muted);max-width:52ch;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--bg)}
+.btn.ghost{color:var(--ink)}
+.btn:hover{opacity:.85}
+.photo{aspect-ratio:4/5;background:var(--soft);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.photo .ini{font:600 88px "Newsreader",Georgia,serif;color:var(--muted)}
+.photo small{color:var(--muted);font-size:12px}
+.photo svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:38%}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about p{margin:0;color:var(--muted)}
+.facts{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;gap:16px;font-size:15px}
+.facts span{color:var(--muted)}
+.tl{border-left:2px solid var(--line);margin:0;padding:0 0 0 28px;list-style:none;display:grid;gap:28px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl h3{margin:0;font-size:18px}
+.tl .where{color:var(--muted);font-size:15px}
+.tl .tag{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:99px;background:var(--soft);font-size:12px;font-weight:600}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card ul{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.skills h3{margin:0 0 4px;font-size:17px}
+.skills p{margin:0;color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--surface);font-size:14px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.contact a{display:block;text-decoration:none}
+.contact a:hover{border-color:var(--accent)}
+.contact small{color:var(--muted);display:block}
+.contact strong{overflow-wrap:anywhere}
+footer{max-width:1040px;margin:72px auto 0;padding:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+@media (max-width:760px){
+  .hero,.about{grid-template-columns:1fr}
+  .photo{max-width:280px;aspect-ratio:1}
+  nav{flex-direction:column;align-items:flex-start;gap:6px}
+  nav ul{max-width:100%}
+  section{padding-top:56px}
+}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Primary">
+    <a class="brand" href="#home">Shapira Bismi M</a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div>
+      <h1>Shapira Bismi M</h1>
+      <p class="role">Aspiring Data Analyst · MCA final-year student</p>
+      <p>I turn raw data into clear answers. With a foundation in SQL, database systems and software development, I’m looking for an entry-level Data Analyst role where I can learn fast and contribute from day one.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:sabirabismi2004@gmail.com">Email me</a>
+        <a class="btn ghost" href="#experience">View experience</a>
+      </div>
+    </div>
+    <!-- To add your photo: replace the .ini and small elements below with <img src="your-photo.jpg" alt="Shapira Bismi M" style="width:100%;height:100%;object-fit:cover"> -->
+    <div class="photo" role="img" aria-label="Photo placeholder">
+      <span class="ini">SB</span><small>Your photo here</small>
+      <svg viewBox="0 0 200 76" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="var(--bar)"><rect x="12" y="46" width="22" height="30"/><rect x="44" y="34" width="22" height="42"/><rect x="76" y="40" width="22" height="36"/><rect x="108" y="22" width="22" height="54"/><rect x="140" y="30" width="22" height="46"/><rect x="172" y="10" width="22" height="66"/></g>
+      </svg>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="about">
+      <p>I’m a motivated MCA student at Jamal Mohamed College, Tiruchirappalli, and a quick learner with a strong interest in software development and working with data. My coursework in database management systems, data structures and computer networks gives me a solid base for analysing and organising information.<br><br>Right now I’m learning how real software teams work through my internship at VDart, and I’m ready to bring that curiosity to an IT company as a Data Analyst.</p>
+      <ul class="facts">
+        <li><span>Target role</span><strong>Data Analyst</strong></li>
+        <li><span>Location</span><strong>Nagapattinam, Tamil Nadu</strong></li>
+        <li><span>Languages</span><strong>Tamil, English</strong></li>
+        <li><span>Availability</span><strong>Final year, open to entry-level roles</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ol class="tl">
+      <li>
+        <h3>MCA <span class="tag">Pursuing</span></h3>
+        <div class="where">Jamal Mohamed College, Tiruchirappalli</div>
+      </li>
+      <li>
+        <h3>BCA <span class="tag">77%</span></h3>
+        <div class="where">Jamal Mohamed College, Tiruchirappalli</div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Data and databases</h3><p>SQL, Database Management Systems</p></div>
+      <div class="card"><h3>Programming</h3><p>C and Java (basics), Data Structures (basics)</p></div>
+      <div class="card"><h3>Web</h3><p>HTML, CSS</p></div>
+      <div class="card"><h3>Tools and fundamentals</h3><p>MS Office, Computer Networks</p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="tl">
+      <li>
+        <h3>Software Trainee Intern, Full Stack <span class="tag">Ongoing</span></h3>
+        <div class="where">VDart Software Technology, Tiruchirappalli</div>
+        <div class="card" style="margin-top:12px">
+          <ul>
+            <li>Learning the real-time software development workflow</li>
+            <li>Working with programming and database concepts</li>
+            <li>Understanding team-based application development</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="project">
+    <h2>Project</h2>
+    <div class="card">
+      <h3 style="margin:0 0 6px">Full Stack internship project at VDart</h3>
+      <p style="margin:0;color:var(--muted)">Hands-on work building application features with a development team, combining front-end pages with database-backed logic.</p>
+      <div class="chips" style="margin-top:16px"><span>SQL</span><span>HTML</span><span>CSS</span><span>Team development</span></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <a class="card" href="tel:+919042984655"><small>Phone</small><strong>+91 90429 84655</strong></a>
+      <a class="card" href="mailto:sabirabismi2004@gmail.com"><small>Email</small><strong>sabirabismi2004@gmail.com</strong></a>
+      <div class="card"><small style="color:var(--muted)">Location</small><strong>Nagapattinam, Tamil Nadu</strong></div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Shapira Bismi M</footer>
+</body>
+</html>
